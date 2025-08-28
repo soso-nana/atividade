@@ -1,0 +1,52 @@
+
+
+
+body {
+    background-color:rgb(209, 244, 229);
+}
+
+a {
+    text-decoration: none;
+    color: darkgreen;
+    padding: 20px;
+    list-style-position: inside ;
+    
+}
+
+h1 {
+    color: rgb(20, 155, 155);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+h2 {
+    color: #115d5d;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+p {
+    color: darkgreen;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+       display: inline-flex;
+}
+
+h3 {
+    color: rgb(36, 112, 36);
+}
+
+iframe{
+    justify-content: center;
+}
+
+img {
+    width: 600px;
+}
+
+ul, li {
+    font-size: 1.2rem;
+    color: #115d5d;
+}
+
+hr {
+    background-color: #115d5d;
+}

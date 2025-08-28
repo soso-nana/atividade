@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascata, Especificidades e Combinadores</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="segundapagina.html">
+</head>
+<body>
+    
+    <header>
+        <h1 id="Titulo Principal">Guia de como usar Cascata, Especificidades e Combinadores, BOX MODEL e DISPLAY</h1>
+           <nav>
+            <ul>
+                <li::marker><a href="#titulo1">Cascata</a></li>
+                <li::marker><a href="#titulo2">Especificidade</a></li>
+                <li::marker><a href="#titulo3">Combinadores</a></li>
+                <li::marker><a href="#titulo4">BOX MODEL</a></li>
+                <li::marker><a href="#titulo5">Display</a></li>
+            </ul>
+           </nav>
+           
+    </header>
+    <hr>
+    <main>
+        <section>
+        <div>
+        <h2 id="titulo1">Cascata</h2>
+
+    <p>A Cascata é um tipo de hierarquia apresentada no CSS, é em ordem progressiva que se apresenta, ou seja, quem "manda" mais é sempre o último comando adicionado.</p>
+
+   
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/QtxI8bdwjJg?si=uv3Q0QjOAjqfN_K-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>Um vídeo sobre Cascata</iframe>
+
+    <hr>
+
+  </div>
+    <div>
+         <header>
+            <nav>
+  <h2 id="titulo2">Especificidade</h2>
+
+    <p>As Especificidades são um tipo de algoritmo que o navegador utiliza para decidir qual regra de estilo será aplicada a um elemento. Seletores com maior especificidade (mais detalhados ou que usam IDs, por exemplo) têm maior peso e suas regras "vencem" as de menor especificidade. Se duas regras têm a mesma especificidade, a que aparece por último na folha de estilos é aplicada.</p>
+
+    </div>
+    
+    <div>
+        <h3>Como as Especificidades são calculadas?</h3>
+
+        <p>A especificidade é calculada com base em um sistema de pontuação para diferentes tipos de seletores: </p>
+
+        <ul>
+            <li>Estilos inline: Têm a maior pontuação. </li>
+            <li>Seletores de ID: São muito específicos e têm uma pontuação alta (como 1,0,0). </li>
+            <li>Seletores de classe, pseudoclasses e seletores de atributo: Têm uma pontuação média (como 0,1,0). </li>
+            <li>Seletores de elemento e pseudoelementos: Têm a menor pontuação (como 0,0,1). </li>
+        </ul>
+    
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/H7Ny1XgmQt8?si=07ZCc4EQkFEneG1V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>Um vídeo sobre Especificidades</iframe>
+    </div>
+    <hr>
+    <div>
+      
+        <h2 id="titulo3">Combinadores</h2>
+
+        <p>No CSS, os combinadores são caracteres que definem a relação entre dois seletores, permitindo que você selecione elementos HTML com base na sua localização e parentesco dentro da árvore do documento (DOM). Existem quatro tipos de combinadores: descendente (espaço), filho (>), irmão adjacente (+) e irmão geral (~). Eles oferecem um controle mais preciso sobre quais elementos serão afetados pelas regras CSS. </p>
+
+        <h3>Tipos de Combinadores</h3>
+
+        <h4>Combinador Descendente (espaço)</h4>
+        <ul>
+            <li>Símbolo: Um espaço em branco. </li>
+            <li>Função: Seleciona elementos que são descendentes (filhos, netos, etc.) de um elemento ancestral especificado. </li>
+            <li>Exemplo: ul li seleciona todos os itens de lista (li) que estão dentro de qualquer lista não ordenada (ul). </li>
+        </ul>
+
+        <h3>Combinador Filho (>)</h3>
+
+        <ul>
+            <li>Símbolo: > (sinal de "maior que"). </li>
+            <li>
+                Função: Seleciona apenas os elementos que são filhos diretos (não qualquer descendente) do elemento especificado. 
+            </li>
+            <li>
+                Exemplo: div > p seleciona todos os parágrafos (p) que são filhos diretos de um div, excluindo os p que estão mais aninhados dentro do <div>. 
+            </li>
+        </ul>
+
+        <h3>Combinador Irmão Adjacente (+)</h3>
+
+        <ul>
+            <li>Símbolo: + (sinal de mais). </li>
+            <li>Função: Seleciona o elemento que está imediatamente após outro elemento especificado, e que seja seu irmão. </li>   
+            <li>Exemplo: h1 + p seleciona o primeiro parágrafo (p) que aparece imediatamente após um elemento h1, sem outros elementos entre eles. </li>
+        </ul>
+
+        <h3>Combinador Irmão Geral (~)</h3>
+
+        <ul>
+            <li>Símbolo: ~ (til).</li>
+            <li>Função: Seleciona todos os elementos que são irmãos de um elemento especificado, e que aparecem após ele, mas não precisam ser imediatamente adjacentes. </li>
+            <li>Exemplo: h1 ~ p seleciona todos os parágrafos (p) que aparecem após um h1 no mesmo nível, mesmo que haja outros elementos entre eles. </li>
+        </ul>
+
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/JPqdshoYCS4?si=Rm-IgXu-ZANEWd2t" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+     <hr>
+    <div>
+        <h2 id="titulo4">BOX MODEL</h2>
+        <img src="https___dev-to-uploads.s3.amazonaws.com_uploads_articles_18sfy7anxl7uj5soub2i.webp" alt="imagem demonstrativa sobre box model">
+        <p>O CSS Box Model (Modelo de Caixa) define como cada elemento HTML é renderizado como uma caixa retangular, com quatro partes essenciais: Conteúdo, Preenchimento (Padding), Borda (Border) e Margem (Margin). O modelo é crucial para controlar a aparência, o tamanho e o espaçamento dos elementos numa página web, determinando o espaço total que cada elemento ocupa no ecrã. 
+</p>
+    <h3>As partes do BOX MODEL</h3>
+
+    <ul>
+        <li>Conteúdo (Content): É a área onde reside o conteúdo principal do elemento, como texto, imagens ou outros elementos. </li>
+
+        <li>Preenchimento (Padding): O espaço que fica entre o conteúdo e a borda do elemento, criando um espaço interno de separação. </li>
+
+        <li>Borda (Border): Uma linha que delimita o conteúdo e o preenchimento, servindo como um contorno visual para a caixa. </li>
+
+        <li>Margem (Margin): A área externa à borda, utilizada para criar um espaço vazio entre o elemento e os elementos vizinhos, separando-o do restante da página. </li>
+    </ul>
+
+    <h3>Como o Box Model funciona:</h3>
+
+    <ul>
+        <li>1. Dimensões do Conteúdo: As propriedades width e height definem o tamanho apenas da área de conteúdo do elemento. </li>
+
+        <li>2. Cálculo Total: Na configuração padrão (box-sizing: content-box), o tamanho total de um elemento é a soma da sua width, padding e border (e margin, que está fora da caixa). 
+</li>
+    </ul>
+    </div>
+<hr>
+<div>
+    <h2 id="titulo5">Display</h2>
+
+    <p>Em CSS, a propriedade display determina como um elemento HTML é renderizado na página. Ela define se o elemento se comporta como um bloco, um elemento em linha ou se é ocultado. A propriedade display é fundamental para o layout e a disposição dos elementos em uma página web. 
+    </p>
+
+    <h3>Valores mais comuns da propriedade display:
+    </h3>
+    <ul>
+        <li>block: O elemento ocupa toda a largura disponível e inicia em uma nova linha. Exemplos: div, p, h1. </li>
+
+        <li>inline: O elemento ocupa apenas o espaço necessário e não inicia em uma nova linha. Exemplos: span, a. </li>
+
+        <li>inline-block: O elemento comporta-se como um elemento inline, mas permite definir largura e altura. </li>
+
+        <li>none: O elemento não é exibido e não ocupa espaço na página. </li>
+
+        <li>flex: Habilita o layout flexível, permitindo um controle mais preciso do alinhamento e distribuição dos elementos dentro de um contêiner. </li>
+
+        <li>grid: Permite criar layouts baseados em grade, com linhas e colunas, facilitando o posicionamento de elementos com mais complexidade. 
+</li>
+    </ul>
+    <div>
+    </div>
+     <a href="#Titulo Principal">volte ao inicio</a>
+    </section>
+    </main>
+    </div>
+   
+</body>
+</html>
